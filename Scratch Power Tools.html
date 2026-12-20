@@ -1,0 +1,2489 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta data-sandbox-injected="" http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src https://fonts.gstatic.com https://www.gstatic.com https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; font-src https://fonts.gstatic.com data: https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; form-action 'none'; frame-src https://www.google.com/maps/; worker-src blob: https://*.scf.usercontent.goog; img-src https://*.gstatic.com https://unsplash.com https://images.unsplash.com https://flagcdn.com https://a.espncdn.com https://placehold.co https://lens.usercontent.google.com https://img.youtube.com https://lh3.googleusercontent.com https://maps.googleapis.com data: https://encrypted-tbn0.gstatic.com https://encrypted-tbn1.gstatic.com https://encrypted-tbn2.gstatic.com https://encrypted-tbn3.gstatic.com https://lh3.googleusercontent.com/grass-cs/ https://lh3.googleusercontent.com/gps-cs-s/ https://lh3.googleusercontent.com/p/; media-src 'none'; object-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://widgetlibs.static.usercontent.goog https://*.scf.usercontent.goog https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; style-src 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://www.gstatic.com/ https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com;"><meta data-sandbox-injected="" charset="UTF-8"><meta data-sandbox-injected="" name="viewport" content="width=device-width, initial-scale=1.0"><meta data-sandbox-injected="true" name="color-scheme" content="dark light"><meta name="enable-onep-api" content="false"><script data-sandbox-injected="true">(function(){var g=Object.defineProperty,k=globalThis,l=function(a,b){if(b)a:{var c=k;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&g(c,a,{configurable:!0,writable:!0,value:b})}};l("Promise.withResolvers",function(a){return a?a:function(){var b,c;return{promise:new Promise(function(d,e){b=d;c=e}),resolve:b,reject:c}}});var m=function(a){return typeof a==="object"&&a!==null&&"kind"in a&&typeof a.kind==="string"&&("payload"in a||a.kind==="___CROSS_FRAME_HANDSHAKE___")},n=class{constructor(){this.j=new Map}i(a){var b=a.data;if(m(b)){let c=b.payload;if(b=this.j.get(b.kind))(a=a.ports&&a.ports.length>0?a.ports:void 0)?b(c,a):b(c)}}sendMessage(a,b,c){if(!this.port)throw Error("a");a={kind:String(a),payload:b||{}};c&&c.length>0?this.port.postMessage(a,c):this.port.postMessage(a)}},p=async function(a){var b=window.parent;
+return a.h?{}:new Promise(c=>{var d=e=>{e.source===b&&m(e.data)&&e.data.kind==="___CROSS_FRAME_HANDSHAKE___"&&(window.removeEventListener("message",d),a.port=e.ports[0],a.port.onmessage=a.i.bind(a),a.h=!0,c(e.data.payload||{}))};window.addEventListener("message",d)})},q=class extends n{constructor(){super(...arguments);this.h=!1}};if(typeof window!=="undefined"&&window.history){let a=window.history.replaceState.bind(window.history);window.history.replaceState=(c,d,e)=>{try{a(c,d,e)}catch{}};let b=window.history.pushState.bind(window.history);window.history.pushState=(c,d,e)=>{try{b(c,d,e)}catch{}}}
+if(typeof window!=="undefined"&&window.fetch){let a=window.fetch.bind(window);window.fetch=async(...b)=>{try{return await a(...b)}catch(c){b=b[0];b=typeof b==="string"?b:b&&typeof b==="object"&&"url"in b?String(b.url||""):String(b||"");if(b.includes("tracking")||b.includes("analytics")||b.includes("beacon"))return new Response(null,{status:204});throw c;}}}var {promise:r,resolve:t}=Promise.withResolvers(),{promise:u,resolve:v}=Promise.withResolvers(),w=!1;
+(async function(){var a=new q,b=await p(a);b&&b.enableSandboxToEditorSync&&(w=!!b.enableSandboxToEditorSync);if(b&&b.initialPayload){let c=b.initialPayload;window.initialPayload=c;window.setTimeout(()=>{window.dispatchEvent(new MessageEvent("message",{data:c}))},0)}t(a);(a=a.port)&&v(a)})();function x(a){r.then(b=>{b.sendMessage("ERROR",{error:a})})}window.onerror=(a,b,c,d,e)=>{x(e);return!0};
+window.onunhandledrejection=a=>{var b=String(a.reason||"");b.includes("Failed to fetch")||b.includes("Content Security Policy")||b.includes("replaceState")||x(Error(a.reason));a.preventDefault()};
+window.document.addEventListener("DOMContentLoaded",()=>{r.then(a=>{a.sendMessage("ISOLATE_READY",{});var b=window.document.querySelector("#resize-target")||window.document.body,c=NaN,d=NaN,e=!1;(new ResizeObserver(()=>{e||(e=!0,window.requestAnimationFrame(()=>{e=!1;var f=Math.ceil(b.scrollHeight),h=Math.ceil(b.scrollWidth);f===c&&h===d||f===0&&h===0||(c=f,d=h,a.sendMessage("RESIZE",{height:f,width:h}))}))})).observe(b);if(w){let f;(new MutationObserver(()=>{f&&window.clearTimeout(f);f=window.setTimeout(()=>
+{f=void 0;a.sendMessage("HTML_CHANGED",{html:"<!DOCTYPE html>\n"+window.document.documentElement.outerHTML})},500)})).observe(window.document.documentElement,{attributes:!0,childList:!0,subtree:!0,characterData:!0})}})});window.addEventListener("resizeRequest",()=>{r.then(a=>{var b=window.document.querySelector("#resize-target")||window.document.body,c=Math.ceil(b.scrollHeight);b=Math.ceil(b.scrollWidth);c===0&&b===0||a.sendMessage("MANUAL_RESIZE",{height:c,width:b})})});
+function y(a){var b=null;a instanceof Element?b=a:a&&a.nodeType===Node.TEXT_NODE&&(b=a.parentElement);if(!b)return null;for(a=b;a&&a!==window.document.body;){if(a.matches('a,button,input,textarea,select,option,details,summary,area,[jsaction],[data-jsaction],[role],[tabindex]:not([tabindex="-1"])'))return z(a);if(a instanceof HTMLElement&&a.isContentEditable)return z(a);a=a.parentElement}return null}
+function z(a){var b={tagName:a.tagName.toUpperCase(),attributes:{}},c=["role","jsaction","data-jsaction","tabindex"];for(let d of c)c=a.getAttribute(d),c!==null&&(b.attributes[d]=c);a instanceof HTMLElement&&a.isContentEditable&&(b.isContentEditable=!0);return b}window.addEventListener("click",a=>{var b=(a=a.target)?y(a):null;r.then(c=>{c.sendMessage("CLICK",{matchedNode:b})})},!0);
+window.addEventListener("request_window_open",a=>{var b=a.detail;r.then(c=>{c.sendMessage("REQUEST_WINDOW_OPEN",{url:b.url,target:b.target,features:b.features})})});window.sandboxConsoleLog=(a,b)=>{r.then(c=>{c.sendMessage("CONSOLE_LOG",{logLevel:a,message:b})})};if(document.querySelector('meta[name="enable-onep-api"]')?.getAttribute("content")==="true"){let a=!1;window.claimPortReady=()=>{if(a)return null;a=!0;return u}}window.logError=x;}).call(this);</script><script>(function(){var d=console.warn,e=console.error,f=console.info;function g(c){return c.map(a=>{try{return a instanceof Error?a.toString():typeof a==="object"?JSON.stringify(a):String(a)}catch(b){return String(a)}}).join(" ")}function h(c,a){return(...b)=>{a.apply(console,b);b=g(b);b.startsWith("Sandbox ready")||b.startsWith("Sandbox frame bootstrapping")||window.sandboxConsoleLog&&window.sandboxConsoleLog(c,b)}}console.log=h("log",console.log);console.warn=h("warn",d);console.error=h("error",e);
+console.info=h("info",f);window.addEventListener("error",c=>{window.sandboxConsoleLog&&window.sandboxConsoleLog("error",c.message)});}).call(this);</script><script>(function(){window.open=(a,b,c)=>{var d;a&&(d=a instanceof URL?a.toString():String(a));window.dispatchEvent(new CustomEvent("request_window_open",{detail:{url:d,target:b,features:c}}));return null};var e,f,g,h,k,l=!1,m=!1;function n(){k=h=g=f=e=void 0;m=l=!1}
+function p(a){if(a.button===0){var b=(a.target instanceof Element?a.target:null)?.closest("a")??void 0;if(a.type!=="mousedown"||!m||b==null||e!==b)if(b){var c=b.getBoundingClientRect();e=b;f=c.left;g=c.top;h=a.clientX;k=a.clientY;l=!1;m=a.type==="pointerdown"}else n()}}function q(a){e!=null&&h!==void 0&&k!==void 0&&(Math.abs(a.clientX-h)>5||Math.abs(a.clientY-k)>5)&&(l=!0)}window.addEventListener("pointerdown",p,!0);window.addEventListener("mousedown",p,!0);
+window.addEventListener("pointermove",q,!0);window.addEventListener("mousemove",q,!0);window.addEventListener("pointercancel",n,!0);
+window.addEventListener("click",a=>{var b=(a.target instanceof Element?a.target:null)?.closest("a"),c=b?.getBoundingClientRect();c=c!==void 0&&f!==void 0&&g!==void 0&&(Math.abs(c.left-f)>5||Math.abs(c.top-g)>5);var d=l||h!==void 0&&k!==void 0&&(Math.abs(a.clientX-h)>5||Math.abs(a.clientY-k)>5);c=a.detail>0&&b!=null&&e===b&&d&&c;n();b&&b.hasAttribute("href")&&(b=b.getAttribute("href")??"",d=b.trim(),d.startsWith("#")||(d=d.replace(/[\u0000-\u0020]+/g,""),d===""||/^javascript:/i.test(d)?a.preventDefault():
+c||a.defaultPrevented?(a.preventDefault(),a.stopPropagation()):(a.preventDefault(),a.stopPropagation(),window.dispatchEvent(new CustomEvent("request_window_open",{detail:{url:b,target:"_blank"}})))))},!0);}).call(this);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Scratch Power Tools — Outerheaven11 Productions</title><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script><style>
+    :root {
+      --bg-dark: #0f172a;
+      --bg-panel: #1e293b;
+      --bg-card: #283548;
+      --border: #334155;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --scratch-orange: #ffab19;
+      --scratch-blue: #4c97ff;
+      --scratch-purple: #9966ff;
+      --scratch-green: #59c059;
+      --scratch-pen: #0fbd8c;
+      --scratch-red: #ff6680;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .brand-badge {
+      background: var(--scratch-orange);
+      color: #1e1b18;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.55rem;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .brand h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .studio-tag {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+    }
+
+    .brand span.subtitle {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .disclaimer-tag {
+      display: inline-block;
+      margin-top: 0.22rem;
+      font-size: 0.71rem;
+      color: #fbbf24;
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.28);
+      padding: 0.1rem 0.48rem;
+      border-radius: 4px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    button, .file-label {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 0.48rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s ease;
+      user-select: none;
+      text-decoration: none;
+    }
+
+    button:hover, .file-label:hover {
+      border-color: var(--accent);
+      background: #334155;
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--scratch-blue);
+      border-color: #3b82f6;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #3b82f6;
+    }
+
+    .btn-export {
+      background: var(--scratch-green);
+      border-color: #46a046;
+      color: #092209;
+    }
+
+    .btn-export:hover {
+      background: #4cb04c;
+    }
+
+    .btn-host {
+      background: var(--scratch-purple);
+      border-color: #8247e5;
+      color: #ffffff;
+    }
+
+    .btn-host:hover {
+      background: #8a52ff;
+    }
+
+    .btn-warning {
+      background: var(--scratch-orange);
+      border-color: #e09100;
+      color: #1c1300;
+    }
+
+    .btn-warning:hover {
+      background: #f59e0b;
+    }
+
+    .btn-danger {
+      background: rgba(248, 113, 113, 0.18);
+      border-color: #f87171;
+      color: #fca5a5;
+    }
+
+    .btn-danger:hover {
+      background: rgba(248, 113, 113, 0.3);
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    /* Main Workspace Grid */
+    .workspace {
+      display: grid;
+      grid-template-columns: 265px 1fr 345px;
+      flex: 1;
+      min-height: calc(100vh - 106px);
+    }
+
+    @media (max-width: 1120px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      border-right: 1px solid var(--border);
+      background: var(--bg-panel);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .panel:last-child {
+      border-right: none;
+      border-left: 1px solid var(--border);
+    }
+
+    .panel-header {
+      padding: 0.6rem 0.9rem;
+      background: rgba(15, 23, 42, 0.5);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-body {
+      padding: 0.8rem;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    /* Left Sidebar: Project Explorer & Block Factory */
+    .project-meta-box {
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.7rem;
+      margin-bottom: 0.9rem;
+      font-size: 0.8rem;
+    }
+
+    .project-meta-box div {
+      margin-bottom: 0.32rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .project-meta-box div:last-child {
+      margin-bottom: 0;
+    }
+
+    .badge-pill {
+      background: var(--bg-card);
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      color: var(--accent);
+      font-family: monospace;
+    }
+
+    .section-label {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin: 0.8rem 0 0.42rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .target-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.52rem 0.68rem;
+      margin-bottom: 0.42rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+    }
+
+    .target-item.active {
+      border-color: var(--scratch-blue);
+      background: rgba(76, 151, 255, 0.16);
+    }
+
+    .snippet-btn {
+      width: 100%;
+      justify-content: flex-start;
+      margin-bottom: 0.38rem;
+      font-size: 0.79rem;
+      text-align: left;
+      padding: 0.46rem 0.62rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Center: Code Editor */
+    .editor-panel {
+      background: #0b1120;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .editor-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      background: #131c31;
+      border-bottom: 1px solid var(--border);
+      padding: 0 0.5rem;
+      gap: 0.25rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      border-radius: 0;
+      padding: 0.62rem 0.9rem;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    .tab-btn.active {
+      color: var(--text-main);
+      border-bottom-color: var(--scratch-orange);
+      background: rgba(255, 171, 25, 0.08);
+    }
+
+    textarea#codeEditor {
+      flex: 1;
+      width: 100%;
+      min-height: 460px;
+      background: #0b1120;
+      color: #e2e8f0;
+      border: none;
+      padding: 1rem;
+      font-family: "Fira Code", "Cascadia Code", Consolas, Monaco, monospace;
+      font-size: 0.87rem;
+      line-height: 1.55;
+      resize: none;
+      outline: none;
+      tab-size: 2;
+    }
+
+    /* Right Sidebar: Custom Block Builder & Validator */
+    .form-group {
+      margin-bottom: 0.65rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+      font-weight: 600;
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      padding: 0.45rem 0.58rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      outline: none;
+    }
+
+    .form-group input:focus, .form-group select:focus {
+      border-color: var(--accent);
+    }
+
+    .template-desc {
+      background: rgba(15, 23, 42, 0.75);
+      border-left: 3px solid var(--scratch-pen);
+      padding: 0.45rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      color: #cbd5e1;
+      margin-bottom: 0.65rem;
+    }
+
+    .visual-preview {
+      background: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.6rem;
+      margin-top: 0.4rem;
+      max-height: 210px;
+      overflow-y: auto;
+    }
+
+    .scratch-block-pill {
+      display: inline-block;
+      padding: 0.32rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #fff;
+      margin: 0.18rem 0;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+      word-break: break-word;
+    }
+
+    /* Fullscreen Drag & Drop Overlay */
+    .drop-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 4000;
+      padding: 1.5rem;
+      pointer-events: none;
+    }
+
+    .drop-overlay.active {
+      display: flex;
+    }
+
+    .drop-box {
+      border: 3px dashed var(--scratch-orange);
+      background: rgba(30, 41, 59, 0.95);
+      border-radius: 18px;
+      padding: 2.5rem 3rem;
+      text-align: center;
+      max-width: 460px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .drop-box-icon {
+      font-size: 2.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .drop-box h2 {
+      font-size: 1.25rem;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+    }
+
+    .drop-box p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Export / Copy Modal (Sandbox-Safe Fallback) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 1rem;
+    }
+
+    .modal-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      width: 100%;
+      max-width: 700px;
+      padding: 1.15rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.55rem;
+    }
+
+    .modal-header h2 {
+      font-size: 1.02rem;
+      color: var(--text-main);
+    }
+
+    .modal-note {
+      font-size: 0.81rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+      background: rgba(15, 23, 42, 0.7);
+      padding: 0.6rem 0.75rem;
+      border-radius: 6px;
+      border-left: 3px solid var(--scratch-green);
+    }
+
+    .data-uri-row {
+      display: flex;
+      gap: 0.45rem;
+      align-items: center;
+    }
+
+    input#exportDataUriBox {
+      flex: 1;
+      background: #070b14;
+      color: #4ade80;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.45rem 0.6rem;
+      font-family: monospace;
+      font-size: 0.76rem;
+      outline: none;
+    }
+
+    textarea#exportSourceBox {
+      width: 100%;
+      height: 155px;
+      background: #070b14;
+      color: #93c5fd;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.7rem;
+      font-family: monospace;
+      font-size: 0.78rem;
+      resize: vertical;
+      outline: none;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      justify-content: flex-end;
+    }
+
+    /* Status Footer / Console */
+    .status-bar {
+      background: #090d16;
+      border-top: 1px solid var(--border);
+      padding: 0.48rem 1.25rem;
+      font-size: 0.79rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .status-msg {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: monospace;
+    }
+
+    .status-ok { color: #4ade80; }
+    .status-err { color: #f87171; }
+    .status-warn { color: #fbbf24; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 3rem;
+      right: 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--accent);
+      color: var(--text-main);
+      padding: 0.72rem 1rem;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      font-size: 0.84rem;
+      z-index: 3000;
+      display: none;
+      max-width: 380px;
+    }
+  </style></head><body><div id="dropOverlay" class="drop-overlay">
+    <div class="drop-box">
+      <div class="drop-box-icon">📂</div>
+      <h2>Drop .sb3 File to Decompile</h2>
+      <p>Release your Scratch 3.0 project file anywhere to convert its blocks into editable JavaScript.</p>
+    </div>
+  </div><header>
+    <div class="brand">
+      <div class="brand-badge">SPT v3.8</div>
+      <div>
+        <h1>
+          Scratch Power Tools
+          <span class="studio-tag">Outerheaven11 Productions</span>
+        </h1>
+        <span class="subtitle">.sb3 ↔ JavaScript Block Editor • Drag &amp; Drop .sb3 • Pen Extension</span>
+        <span class="disclaimer-tag">Unofficial community tool — Not affiliated with, endorsed by, or sponsored by Scratch or the Scratch Team.</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <label class="file-label" for="sb3Upload" title="Click to browse or drag &amp; drop an .sb3 file anywhere">
+        📂 Import / Drop .sb3
+      </label>
+      <input type="file" id="sb3Upload" accept=".sb3,.zip">
+
+      <button id="btnResetStarter" title="Load a clean valid Scratch 3.0 starter project">
+        ✨ New Project
+      </button>
+
+      <button id="btnCompilePreview" class="btn-primary" title="Compile JavaScript and validate Scratch 3.0 project.json">
+        ⚡ Compile JS
+      </button>
+
+      <button id="btnExportSb3" class="btn-export" title="Build and download .sb3 ready to upload to scratch.mit.edu">
+        📦 Export .sb3
+      </button>
+
+      <button id="btnDownloadHtml" class="btn-host" title="Save or copy this standalone tool as index.html for GitHub Pages">
+        🌐 Get index.html
+      </button>
+    </div>
+  </header><main class="workspace">
+    <!-- Left Sidebar -->
+    <aside class="panel">
+      <div class="panel-header">
+        <span>Project Inspector</span>
+        <span id="assetCountBadge" class="badge-pill">2 assets</span>
+      </div>
+      <div class="panel-body">
+        <div class="project-meta-box">
+          <div><span>File:</span> <strong id="metaFileName">starter_project.sb3</strong></div>
+          <div><span>Extensions:</span> <span id="metaExtensions" class="badge-pill">pen</span></div>
+          <div><span>Targets:</span> <span id="metaTargetCount" class="badge-pill">2</span></div>
+          <div><span>Total Blocks:</span> <span id="metaBlockCount" class="badge-pill">14</span></div>
+        </div>
+
+        <div class="section-label">Targets (Stage &amp; Sprites)</div>
+        <div id="targetList"><div class="target-item active">
+          <span>🖼️ <strong>Stage</strong></span>
+          <span class="badge-pill">0 blks</span>
+        </div><div class="target-item">
+          <span>🐱 <strong>PowerBot</strong></span>
+          <span class="badge-pill">14 blks</span>
+        </div></div>
+
+        <div class="section-label">Insert Quick JS Snippets</div>
+        <button class="snippet-btn" data-snippet="penSpiral">
+          <span class="dot" style="background:#0fbd8c"></span> Pen Extension: Rainbow Spiral Art
+        </button>
+        <button class="snippet-btn" data-snippet="greenFlagScript">
+          <span class="dot" style="background:#ffbf00"></span> Event: When Flag Clicked + Loop
+        </button>
+        <button class="snippet-btn" data-snippet="customProcedure">
+          <span class="dot" style="background:#ff6680"></span> My Block: Custom Procedure (Warp)
+        </button>
+        <button class="snippet-btn" data-snippet="newSprite">
+          <span class="dot" style="background:#4c97ff"></span> Add New Sprite via JS
+        </button>
+      </div>
+    </aside>
+
+    <!-- Center Editor -->
+    <section class="editor-panel">
+      <div class="editor-tabs">
+        <button class="tab-btn active" data-tab="js">📜 Project JavaScript (Editable)</button>
+        <button class="tab-btn" data-tab="json">🔍 Compiled project.json</button>
+      </div>
+
+      <textarea id="codeEditor" spellcheck="false" placeholder="Drag &amp; drop an .sb3 file anywhere on this window, or write Scratch Power Tools JavaScript here...">// ============================================================================
+// SCRATCH POWER TOOLS (Outerheaven11 Productions) — STARTER PROJECT
+// Unofficial tool — Not affiliated with Scratch or the Scratch Team.
+// ============================================================================
+
+const project = new ScratchProjectBuilder();
+project.enableExtension("pen");
+
+// 1. Stage Setup
+const stage = project.addTarget({
+  isStage: true,
+  name: "Stage"
+});
+
+// 2. PowerBot Sprite Setup
+const sprite1 = project.addTarget({
+  isStage: false,
+  name: "PowerBot",
+  x: 0,
+  y: 0,
+  size: 100,
+  direction: 90
+});
+
+const scoreVarId = sprite1.addVariable("Steps Drawn", 0);
+
+// Build a Pen + Motion script starting with When Green Flag Clicked
+sprite1.addScript(48, 48, [
+  { opcode: "event_whenflagclicked" },
+  { opcode: "pen_clear" },
+  { opcode: "motion_gotoxy", inputs: { X: 0, Y: 0 } },
+  { opcode: "motion_pointindirection", inputs: { DIRECTION: 90 } },
+  {
+    opcode: "pen_setPenColorToColor",
+    inputs: { COLOR: [1, [9, "#0fbd8c"]] }
+  },
+  {
+    opcode: "pen_setPenSizeTo",
+    inputs: { SIZE: 3 }
+  },
+  { opcode: "pen_penDown" },
+  {
+    opcode: "looks_sayforsecs",
+    inputs: {
+      MESSAGE: "Drawing geometric star with Pen!",
+      SECS: 1
+    }
+  },
+  {
+    opcode: "control_repeat",
+    inputs: {
+      TIMES: 12,
+      SUBSTACK: {
+        __substack: [
+          {
+            opcode: "motion_movesteps",
+            inputs: { STEPS: 75 }
+          },
+          {
+            opcode: "motion_turnright",
+            inputs: { DEGREES: 150 }
+          },
+          {
+            opcode: "pen_changePenColorParamBy",
+            fields: { COLOR_PARAM: "color" },
+            inputs: { VALUE: 8 }
+          },
+          {
+            opcode: "data_changevariableby",
+            fields: { VARIABLE: ["Steps Drawn", scoreVarId] },
+            inputs: { VALUE: 1 }
+          }
+        ]
+      }
+    }
+  },
+  { opcode: "pen_penUp" }
+]);
+
+return project.toProjectJSON();</textarea>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="panel">
+      <div class="panel-header">
+        <span>Block Template Inserter</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label" style="margin-top:0;">A) Choose Target &amp; Insertion Mode</div>
+
+        <div class="form-group">
+          <label for="builderTarget">Target Sprite / Stage</label>
+          <select id="builderTarget"><option value="0">Stage (Stage)</option><option value="1">PowerBot (Sprite)</option></select>
+        </div>
+
+        <div class="form-group">
+          <label for="builderInsertMode">Where to Insert Block</label>
+          <select id="builderInsertMode">
+            <option value="append_active">Append to Target's Active Script (or create new)</option>
+            <option value="new_flag_stack">Start New "When Green Flag Clicked" Stack</option>
+            <option value="standalone">Standalone Floating Block</option>
+          </select>
+        </div>
+
+        <div class="section-label">B) Choose Block Template</div>
+
+        <div class="form-group">
+          <label for="builderCategory">Block Category (Core + Pen Extension)</label>
+          <select id="builderCategory">
+            <option value="pen">🖊️ Pen Extension</option>
+            <option value="motion">🔵 Motion</option>
+            <option value="looks">🟣 Looks</option>
+            <option value="events">🟡 Events</option>
+            <option value="control">🟠 Control</option>
+            <option value="data">🟧 Variables</option>
+            <option value="custom">⚙️ Custom / Raw Opcode</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="builderPreset">Block Template</label>
+          <select id="builderPreset"><option value="pen_clear">erase all (pen_clear)</option><option value="pen_stamp">stamp (pen_stamp)</option><option value="pen_penDown">pen down (pen_penDown)</option><option value="pen_penUp">pen up (pen_penUp)</option><option value="pen_setPenColorToColor">set pen color to [#0fbd8c]</option><option value="pen_changePenColorParamBy">change pen [color] by (10)</option><option value="pen_setPenSizeTo">set pen size to (4)</option><option value="pen_changePenSizeBy">change pen size by (1)</option></select>
+        </div>
+
+        <div id="templateDescription" class="template-desc">Clears all pen marks and stamps from the Stage. Automatically adds 'pen' extension.</div>
+
+        <div class="form-group">
+          <label for="builderOpcode">Scratch Opcode</label>
+          <input type="text" id="builderOpcode" value="pen_penDown">
+        </div>
+
+        <div class="form-group">
+          <label for="builderArgs">Inputs / Fields (JSON)</label>
+          <input type="text" id="builderArgs" value="{}">
+        </div>
+
+        <button id="btnInjectBlock" class="btn-warning" style="width:100%; justify-content:center;">
+          ➕ Insert Block into JS Workspace
+        </button>
+
+        <div class="section-label">Live Block Tree Preview</div>
+        <div id="visualTree" class="visual-preview"><div style="color:var(--text-muted); font-size:0.8rem;">No top-level scripts on <strong>Stage</strong>.</div></div>
+
+        <div class="section-label">Reupload Compatibility Check</div>
+        <div id="validationBox" class="project-meta-box" style="font-size:0.77rem; color:#4ade80;">✅ <strong>Ready for scratch.mit.edu:</strong> 14 blocks &amp; 2 assets verified.</div>
+      </div>
+    </aside>
+  </main><div id="exportModal" class="modal-backdrop" style="display: none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="exportModalTitle">📦 Exported starter_project_powertools.sb3 (1.9 KB)</h2>
+        <button id="btnCloseModal" class="btn-danger" style="padding:0.3rem 0.6rem;">✕ Close</button>
+      </div>
+      <div class="modal-note" id="exportModalNote">Click <strong>⬇️ Direct Download (starter_project_powertools.sb3)</strong> or <strong>💾 Save As starter_project_powertools.sb3...</strong>. If your OS or browser ever saves it with a <code>.zip</code> extension, simply rename <code>.zip</code> to <code>.sb3</code>—an <code>.sb3</code> file is an identical ZIP container with a <code>.sb3</code> extension, and <strong>scratch.mit.edu</strong> accepts it directly.</div>
+
+      <div class="modal-actions" style="justify-content:flex-start;">
+        <a id="btnModalBlobDownload" class="file-label btn-export" download="starter_project_powertools.sb3" type="application/octet-stream" href="blob:null/5776a13b-46d0-46af-bed6-71fd4e97e8b1">⬇️ Direct Download (starter_project_powertools.sb3)</a>
+        <button id="btnModalSavePicker" class="btn-primary">💾 Save As starter_project_powertools.sb3...</button>
+      </div>
+
+      <div style="font-size:0.74rem; font-weight:700; color:var(--text-muted); text-transform:uppercase;">
+        Pasteable Download URL (Open a new tab, paste into address bar, press Enter)
+      </div>
+      <div class="data-uri-row">
+        <input type="text" id="exportDataUriBox" readonly="">
+        <button id="btnCopyDataUri" class="btn-warning">📋 Copy Download URL</button>
+      </div>
+
+      <div style="font-size:0.74rem; font-weight:700; color:var(--text-muted); text-transform:uppercase;" id="exportSourceLabel">Compiled project.json Preview</div>
+      <textarea id="exportSourceBox" readonly=""></textarea>
+
+      <div class="modal-actions">
+        <button id="btnModalCopy">📋 Copy Text Box</button>
+      </div>
+    </div>
+  </div><footer class="status-bar">
+    <div class="status-msg" id="statusBarMsg"><span class="status-ok">● Valid</span> — Compiled 2 target(s), 14 block(s).</div>
+    <div style="color:var(--text-muted); font-size:0.75rem;">
+      By <strong>Outerheaven11 Productions</strong> • Not affiliated with Scratch
+    </div>
+  </footer><div id="toast" class="toast" style="display: none; border-color: rgb(56, 189, 248);">✅ Copied download URL! Open a new browser tab, paste into the address bar, and press Enter.</div><script>
+    /**
+     * SCRATCH POWER TOOLS v3.8 — Outerheaven11 Productions
+     * Disclaimer: Unofficial community tool; not affiliated with Scratch or the Scratch Team.
+     */
+
+    const DEFAULT_STAGE_SVG = `<svg version="1.1" width="480" height="360" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="480" height="360" fill="#FFFFFF"/></svg>`;
+    const DEFAULT_STAGE_MD5 = "cd21514d0531fdffb22204e0ec5ed84a";
+
+    const DEFAULT_SPRITE_SVG = `<svg version="1.1" width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="28" fill="#4C97FF" stroke="#2B6CB0" stroke-width="4"/><circle cx="23" cy="25" r="4" fill="#FFFFFF"/><circle cx="41" cy="25" r="4" fill="#FFFFFF"/><path d="M 20 38 Q 32 48 44 38" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`;
+    const DEFAULT_SPRITE_MD5 = "83a9787d4cb6f3b7632b4ddfebf74367";
+
+    const AppState = {
+      fileName: "starter_project.sb3",
+      activeTab: "js",
+      selectedTargetIndex: 0,
+      jsSource: "",
+      compiledProject: null,
+      assetFiles: new Map(),
+      lastExportBlob: null,
+      lastExportName: "project.sb3",
+      lastBlobUrl: null
+    };
+
+    const BLOCK_TEMPLATES = {
+      pen: [
+        {
+          id: "pen_clear",
+          label: "erase all (pen_clear)",
+          opcode: "pen_clear",
+          args: {},
+          fields: {},
+          desc: "Clears all pen marks and stamps from the Stage. Automatically adds 'pen' extension."
+        },
+        {
+          id: "pen_stamp",
+          label: "stamp (pen_stamp)",
+          opcode: "pen_stamp",
+          args: {},
+          fields: {},
+          desc: "Stamps an image of the sprite onto the Stage pen layer."
+        },
+        {
+          id: "pen_penDown",
+          label: "pen down (pen_penDown)",
+          opcode: "pen_penDown",
+          args: {},
+          fields: {},
+          desc: "Lowers the sprite's pen so it draws as it moves."
+        },
+        {
+          id: "pen_penUp",
+          label: "pen up (pen_penUp)",
+          opcode: "pen_penUp",
+          args: {},
+          fields: {},
+          desc: "Raises the sprite's pen so moving does not draw."
+        },
+        {
+          id: "pen_setPenColorToColor",
+          label: "set pen color to [#0fbd8c]",
+          opcode: "pen_setPenColorToColor",
+          args: { COLOR: [1, [9, "#0fbd8c"]] },
+          fields: {},
+          desc: "Sets the pen color using a hex color string (e.g. #ff0055)."
+        },
+        {
+          id: "pen_changePenColorParamBy",
+          label: "change pen [color] by (10)",
+          opcode: "pen_changePenColorParamBy",
+          args: { VALUE: 10 },
+          fields: { COLOR_PARAM: "color" },
+          desc: "Changes pen color, saturation, brightness, or transparency."
+        },
+        {
+          id: "pen_setPenSizeTo",
+          label: "set pen size to (4)",
+          opcode: "pen_setPenSizeTo",
+          args: { SIZE: 4 },
+          fields: {},
+          desc: "Sets the stroke thickness of the pen in pixels."
+        },
+        {
+          id: "pen_changePenSizeBy",
+          label: "change pen size by (1)",
+          opcode: "pen_changePenSizeBy",
+          args: { SIZE: 1 },
+          fields: {},
+          desc: "Increases or decreases the pen thickness."
+        }
+      ],
+      motion: [
+        {
+          id: "motion_movesteps",
+          label: "move (25) steps",
+          opcode: "motion_movesteps",
+          args: { STEPS: 25 },
+          fields: {},
+          desc: "Moves the sprite forward in its current direction."
+        },
+        {
+          id: "motion_turnright",
+          label: "turn right (15) degrees",
+          opcode: "motion_turnright",
+          args: { DEGREES: 15 },
+          fields: {},
+          desc: "Rotates the sprite clockwise."
+        },
+        {
+          id: "motion_turnleft",
+          label: "turn left (15) degrees",
+          opcode: "motion_turnleft",
+          args: { DEGREES: 15 },
+          fields: {},
+          desc: "Rotates the sprite counter-clockwise."
+        },
+        {
+          id: "motion_gotoxy",
+          label: "go to x: (0) y: (0)",
+          opcode: "motion_gotoxy",
+          args: { X: 0, Y: 0 },
+          fields: {},
+          desc: "Moves the sprite immediately to the specified Scratch coordinates."
+        },
+        {
+          id: "motion_pointindirection",
+          label: "point in direction (90)",
+          opcode: "motion_pointindirection",
+          args: { DIRECTION: 90 },
+          fields: {},
+          desc: "Points the sprite in a compass angle (90 = right, 0 = up)."
+        }
+      ],
+      looks: [
+        {
+          id: "looks_sayforsecs",
+          label: "say [Hello!] for (1.5) secs",
+          opcode: "looks_sayforsecs",
+          args: { MESSAGE: "Hello from Scratch Power Tools!", SECS: 1.5 },
+          fields: {},
+          desc: "Displays a speech bubble above the sprite for the given seconds."
+        },
+        {
+          id: "looks_say",
+          label: "say [Hello!]",
+          opcode: "looks_say",
+          args: { MESSAGE: "Running JS Blocks!" },
+          fields: {},
+          desc: "Sets a persistent speech bubble on the sprite."
+        },
+        {
+          id: "looks_changesizeby",
+          label: "change size by (10)",
+          opcode: "looks_changesizeby",
+          args: { CHANGE: 10 },
+          fields: {},
+          desc: "Changes the sprite's visual scale percentage."
+        },
+        {
+          id: "looks_setsizeto",
+          label: "set size to (100) %",
+          opcode: "looks_setsizeto",
+          args: { SIZE: 100 },
+          fields: {},
+          desc: "Sets the sprite's size percentage."
+        },
+        {
+          id: "looks_show",
+          label: "show",
+          opcode: "looks_show",
+          args: {},
+          fields: {},
+          desc: "Makes the sprite visible on the Stage."
+        },
+        {
+          id: "looks_hide",
+          label: "hide",
+          opcode: "looks_hide",
+          args: {},
+          fields: {},
+          desc: "Hides the sprite on the Stage."
+        }
+      ],
+      events: [
+        {
+          id: "event_whenflagclicked",
+          label: "when green flag clicked",
+          opcode: "event_whenflagclicked",
+          args: {},
+          fields: {},
+          desc: "Hat block that runs when the Green Flag is clicked."
+        },
+        {
+          id: "event_whenthisspriteclicked",
+          label: "when this sprite clicked",
+          opcode: "event_whenthisspriteclicked",
+          args: {},
+          fields: {},
+          desc: "Hat block that runs when you click the sprite on the Stage."
+        },
+        {
+          id: "event_broadcast",
+          label: "broadcast [message1]",
+          opcode: "event_broadcast",
+          args: { BROADCAST_INPUT: [1, [11, "message1", "msg_default"]] },
+          fields: {},
+          desc: "Broadcasts an event message to all sprites."
+        }
+      ],
+      control: [
+        {
+          id: "control_repeat",
+          label: "repeat (10) { move + turn }",
+          opcode: "control_repeat",
+          args: {
+            TIMES: 10,
+            SUBSTACK: {
+              __substack: [
+                { opcode: "motion_movesteps", inputs: { STEPS: 20 } },
+                { opcode: "motion_turnright", inputs: { DEGREES: 36 } }
+              ]
+            }
+          },
+          fields: {},
+          desc: "Loops inner blocks a fixed number of times."
+        },
+        {
+          id: "control_wait",
+          label: "wait (0.5) seconds",
+          opcode: "control_wait",
+          args: { DURATION: 0.5 },
+          fields: {},
+          desc: "Pauses script execution for the specified seconds."
+        },
+        {
+          id: "control_forever",
+          label: "forever { turn 5 degrees }",
+          opcode: "control_forever",
+          args: {
+            SUBSTACK: {
+              __substack: [
+                { opcode: "motion_turnright", inputs: { DEGREES: 5 } }
+              ]
+            }
+          },
+          fields: {},
+          desc: "Continuously repeats inner blocks."
+        }
+      ],
+      data: [
+        {
+          id: "data_setvariableto",
+          label: "set [my variable] to (0)",
+          opcode: "data_setvariableto",
+          args: { VALUE: 0 },
+          fields: { VARIABLE: ["my variable", "var_default"] },
+          desc: "Sets a Scratch variable to a number or string."
+        },
+        {
+          id: "data_changevariableby",
+          label: "change [my variable] by (1)",
+          opcode: "data_changevariableby",
+          args: { VALUE: 1 },
+          fields: { VARIABLE: ["my variable", "var_default"] },
+          desc: "Adds a value to a Scratch variable."
+        }
+      ],
+      custom: [
+        {
+          id: "custom_raw",
+          label: "Custom Raw Opcode (Edit Below)",
+          opcode: "motion_glidesecstoxy",
+          args: { SECS: 1, X: 50, Y: 50 },
+          fields: {},
+          desc: "Enter any valid Scratch 3.0 opcode and JSON inputs/fields."
+        }
+      ]
+    };
+
+    // DOM References
+    const codeEditor = document.getElementById("codeEditor");
+    const sb3Upload = document.getElementById("sb3Upload");
+    const dropOverlay = document.getElementById("dropOverlay");
+    const targetListEl = document.getElementById("targetList");
+    const builderTargetEl = document.getElementById("builderTarget");
+    const builderInsertModeEl = document.getElementById("builderInsertMode");
+    const builderCategoryEl = document.getElementById("builderCategory");
+    const builderPresetEl = document.getElementById("builderPreset");
+    const templateDescEl = document.getElementById("templateDescription");
+    const builderOpcodeEl = document.getElementById("builderOpcode");
+    const builderArgsEl = document.getElementById("builderArgs");
+    const visualTreeEl = document.getElementById("visualTree");
+    const validationBoxEl = document.getElementById("validationBox");
+    const statusBarMsgEl = document.getElementById("statusBarMsg");
+    const toastEl = document.getElementById("toast");
+
+    function showToast(message, isError = false) {
+      toastEl.textContent = message;
+      toastEl.style.borderColor = isError ? "#f87171" : "#38bdf8";
+      toastEl.style.display = "block";
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toastEl.style.display = "none";
+      }, 4500);
+    }
+
+    function setStatus(type, text) {
+      const cls = type === "ok" ? "status-ok" : type === "err" ? "status-err" : "status-warn";
+      const label = type === "ok" ? "● Valid" : type === "err" ? "● Error" : "● Working";
+      statusBarMsgEl.innerHTML = `<span class="${cls}">${label}</span> — ${text}`;
+    }
+
+    function makeUid(prefix = "blk") {
+      return prefix + "_" + Math.random().toString(36).substring(2, 10) + Date.now().toString(36).slice(-4);
+    }
+
+    function copyTextFallback(text) {
+      const temp = document.createElement("textarea");
+      temp.value = text;
+      temp.style.position = "fixed";
+      temp.style.left = "-9999px";
+      document.body.appendChild(temp);
+      temp.focus();
+      temp.select();
+      temp.setSelectionRange(0, temp.value.length);
+      let success = false;
+      try {
+        success = document.execCommand("copy");
+      } catch (_) {}
+      document.body.removeChild(temp);
+      return success;
+    }
+
+    class ScratchProjectBuilder {
+      constructor(baseMeta = null, baseMonitors = [], baseExtensions = []) {
+        this.targets = [];
+        this.monitors = Array.isArray(baseMonitors) ? JSON.parse(JSON.stringify(baseMonitors)) : [];
+        this.extensions = Array.isArray(baseExtensions) ? JSON.parse(JSON.stringify(baseExtensions)) : [];
+        this.meta = baseMeta || {
+          semver: "3.0.0",
+          vm: "0.2.0",
+          agent: "Scratch Power Tools 3.8 (Outerheaven11 Productions)"
+        };
+      }
+
+      enableExtension(extId) {
+        if (extId && !this.extensions.includes(extId)) {
+          this.extensions.push(extId);
+        }
+      }
+
+      addTarget(config) {
+        const isStage = Boolean(config.isStage);
+        const defaultCostume = isStage
+          ? {
+              name: "backdrop1",
+              dataFormat: "svg",
+              assetId: DEFAULT_STAGE_MD5,
+              md5ext: `${DEFAULT_STAGE_MD5}.svg`,
+              rotationCenterX: 240,
+              rotationCenterY: 180
+            }
+          : {
+              name: "costume1",
+              bitmapResolution: 1,
+              dataFormat: "svg",
+              assetId: DEFAULT_SPRITE_MD5,
+              md5ext: `${DEFAULT_SPRITE_MD5}.svg`,
+              rotationCenterX: 32,
+              rotationCenterY: 32
+            };
+
+        const targetObj = {
+          isStage,
+          name: config.name || (isStage ? "Stage" : "Sprite1"),
+          variables: config.variables || {},
+          lists: config.lists || {},
+          broadcasts: config.broadcasts || {},
+          blocks: {},
+          comments: config.comments || {},
+          currentCostume: config.currentCostume || 0,
+          costumes: config.costumes && config.costumes.length > 0 ? config.costumes : [defaultCostume],
+          sounds: config.sounds || [],
+          volume: config.volume !== undefined ? config.volume : 100,
+          layerOrder: config.layerOrder !== undefined ? config.layerOrder : (isStage ? 0 : this.targets.length),
+        };
+
+        if (isStage) {
+          targetObj.tempo = config.tempo || 60;
+          targetObj.videoTransparency = config.videoTransparency || 50;
+          targetObj.videoState = config.videoState || "on";
+          targetObj.textToSpeechLanguage = config.textToSpeechLanguage || null;
+        } else {
+          targetObj.visible = config.visible !== undefined ? config.visible : true;
+          targetObj.x = config.x || 0;
+          targetObj.y = config.y || 0;
+          targetObj.size = config.size !== undefined ? config.size : 100;
+          targetObj.direction = config.direction !== undefined ? config.direction : 90;
+          targetObj.draggable = Boolean(config.draggable);
+          targetObj.rotationStyle = config.rotationStyle || "all around";
+        }
+
+        const targetHandle = new ScratchTargetHandle(targetObj, this);
+        this.targets.push(targetObj);
+        return targetHandle;
+      }
+
+      toProjectJSON() {
+        const hasStage = this.targets.some(t => t.isStage);
+        if (!hasStage) {
+          this.targets.unshift({
+            isStage: true,
+            name: "Stage",
+            variables: {},
+            lists: {},
+            broadcasts: {},
+            blocks: {},
+            comments: {},
+            currentCostume: 0,
+            costumes: [{
+              name: "backdrop1",
+              dataFormat: "svg",
+              assetId: DEFAULT_STAGE_MD5,
+              md5ext: `${DEFAULT_STAGE_MD5}.svg`,
+              rotationCenterX: 240,
+              rotationCenterY: 180
+            }],
+            sounds: [],
+            volume: 100,
+            layerOrder: 0,
+            tempo: 60,
+            videoTransparency: 50,
+            videoState: "on",
+            textToSpeechLanguage: null
+          });
+        }
+
+        for (const t of this.targets) {
+          for (const b of Object.values(t.blocks || {})) {
+            if (b && typeof b === "object" && typeof b.opcode === "string" && b.opcode.startsWith("pen_")) {
+              this.enableExtension("pen");
+            }
+          }
+        }
+
+        return {
+          targets: this.targets,
+          monitors: this.monitors,
+          extensions: this.extensions,
+          meta: this.meta
+        };
+      }
+    }
+
+    class ScratchTargetHandle {
+      constructor(targetObj, projectBuilder) {
+        this.raw = targetObj;
+        this.project = projectBuilder;
+      }
+
+      addVariable(name, initialValue = 0, id = null) {
+        const varId = id || makeUid("var");
+        this.raw.variables[varId] = [name, initialValue];
+        return varId;
+      }
+
+      addList(name, initialItems = [], id = null) {
+        const listId = id || makeUid("list");
+        this.raw.lists[listId] = [name, initialItems];
+        return listId;
+      }
+
+      addScript(x, y, blockDefs) {
+        if (!Array.isArray(blockDefs) || blockDefs.length === 0) return [];
+        const createdIds = [];
+
+        for (let i = 0; i < blockDefs.length; i++) {
+          const def = blockDefs[i];
+          const id = def.id || makeUid("blk");
+          createdIds.push(id);
+
+          if (this.project && typeof def.opcode === "string" && def.opcode.startsWith("pen_")) {
+            this.project.enableExtension("pen");
+          }
+
+          const blockNode = {
+            opcode: def.opcode,
+            next: null,
+            parent: i === 0 ? null : createdIds[i - 1],
+            inputs: this._normalizeInputs(def.inputs || {}, id),
+            fields: this._normalizeFields(def.fields || {}),
+            shadow: Boolean(def.shadow),
+            topLevel: i === 0
+          };
+
+          if (i === 0) {
+            blockNode.x = x;
+            blockNode.y = y;
+          }
+          if (def.mutation) {
+            blockNode.mutation = def.mutation;
+          }
+
+          this.raw.blocks[id] = blockNode;
+
+          if (i > 0) {
+            this.raw.blocks[createdIds[i - 1]].next = id;
+          }
+        }
+        return createdIds;
+      }
+
+      appendBlocks(blockDefs) {
+        if (!Array.isArray(blockDefs) || blockDefs.length === 0) return [];
+        const blocks = this.raw.blocks;
+        const topIds = Object.keys(blocks).filter(id => blocks[id] && blocks[id].topLevel);
+
+        if (topIds.length === 0) {
+          return this.addScript(48, 48, [
+            { opcode: "event_whenflagclicked" },
+            ...blockDefs
+          ]);
+        }
+
+        let tailId = topIds[0];
+        const guardSet = new Set();
+        while (blocks[tailId] && blocks[tailId].next && !guardSet.has(tailId)) {
+          guardSet.add(tailId);
+          tailId = blocks[tailId].next;
+        }
+
+        const insertedIds = [];
+        let prevId = tailId;
+
+        for (let i = 0; i < blockDefs.length; i++) {
+          const def = blockDefs[i];
+          const id = def.id || makeUid("blk");
+          insertedIds.push(id);
+
+          if (this.project && typeof def.opcode === "string" && def.opcode.startsWith("pen_")) {
+            this.project.enableExtension("pen");
+          }
+
+          const blockNode = {
+            opcode: def.opcode,
+            next: null,
+            parent: prevId,
+            inputs: this._normalizeInputs(def.inputs || {}, id),
+            fields: this._normalizeFields(def.fields || {}),
+            shadow: Boolean(def.shadow),
+            topLevel: false
+          };
+          if (def.mutation) blockNode.mutation = def.mutation;
+
+          blocks[id] = blockNode;
+          if (blocks[prevId]) {
+            blocks[prevId].next = id;
+          }
+          prevId = id;
+        }
+
+        return insertedIds;
+      }
+
+      substack(blockDefs, parentId) {
+        if (!Array.isArray(blockDefs) || blockDefs.length === 0) return null;
+        const ids = [];
+        for (let i = 0; i < blockDefs.length; i++) {
+          const def = blockDefs[i];
+          const id = def.id || makeUid("sub");
+          ids.push(id);
+
+          if (this.project && typeof def.opcode === "string" && def.opcode.startsWith("pen_")) {
+            this.project.enableExtension("pen");
+          }
+
+          const node = {
+            opcode: def.opcode,
+            next: null,
+            parent: i === 0 ? parentId : ids[i - 1],
+            inputs: this._normalizeInputs(def.inputs || {}, id),
+            fields: this._normalizeFields(def.fields || {}),
+            shadow: Boolean(def.shadow),
+            topLevel: false
+          };
+          if (def.mutation) node.mutation = def.mutation;
+
+          this.raw.blocks[id] = node;
+          if (i > 0) {
+            this.raw.blocks[ids[i - 1]].next = id;
+          }
+        }
+        return ids[0];
+      }
+
+      reporter(opcode, inputs = {}, fields = {}, mutation = null) {
+        const id = makeUid("rep");
+        const node = {
+          opcode,
+          next: null,
+          parent: null,
+          inputs: this._normalizeInputs(inputs, id),
+          fields: this._normalizeFields(fields),
+          shadow: false,
+          topLevel: false
+        };
+        if (mutation) node.mutation = mutation;
+        this.raw.blocks[id] = node;
+        return id;
+      }
+
+      injectRawBlocks(rawBlocksMap) {
+        Object.assign(this.raw.blocks, rawBlocksMap);
+      }
+
+      _normalizeInputs(inputsObj, ownerBlockId) {
+        const normalized = {};
+        for (const [key, val] of Object.entries(inputsObj)) {
+          if (Array.isArray(val)) {
+            normalized[key] = val;
+            if (typeof val[1] === "string" && this.raw.blocks[val[1]]) {
+              this.raw.blocks[val[1]].parent = ownerBlockId;
+            }
+          } else if (val && typeof val === "object" && val.__substack) {
+            const firstSubId = this.substack(val.__substack, ownerBlockId);
+            if (firstSubId) {
+              normalized[key] = [2, firstSubId];
+            }
+          } else if (typeof val === "string" && this.raw.blocks[val]) {
+            this.raw.blocks[val].parent = ownerBlockId;
+            normalized[key] = [2, val];
+          } else if (typeof val === "number") {
+            normalized[key] = [1, [4, String(val)]];
+          } else if (typeof val === "string") {
+            normalized[key] = [1, [10, val]];
+          } else if (typeof val === "boolean") {
+            normalized[key] = [1, [10, val ? "true" : "false"]];
+          }
+        }
+        return normalized;
+      }
+
+      _normalizeFields(fieldsObj) {
+        const normalized = {};
+        for (const [key, val] of Object.entries(fieldsObj)) {
+          if (Array.isArray(val)) {
+            normalized[key] = val;
+          } else {
+            normalized[key] = [String(val), null];
+          }
+        }
+        return normalized;
+      }
+    }
+
+    function decompileProjectToJS(projectJson) {
+      const lines = [];
+      lines.push(`// ============================================================================`);
+      lines.push(`// SCRATCH POWER TOOLS (Outerheaven11 Productions) — EDITABLE JS`);
+      lines.push(`// Unofficial tool — Not affiliated with Scratch or the Scratch Team.`);
+      lines.push(`// ============================================================================\n`);
+
+      lines.push(`const project = new ScratchProjectBuilder(`);
+      lines.push(`  ${JSON.stringify(projectJson.meta || { semver: "3.0.0", vm: "0.2.0", agent: "Scratch Power Tools" })},`);
+      lines.push(`  ${JSON.stringify(projectJson.monitors || [])},`);
+      lines.push(`  ${JSON.stringify(projectJson.extensions || [])}`);
+      lines.push(`);\n`);
+
+      (projectJson.targets || []).forEach((target, idx) => {
+        const varName = target.isStage ? "stage" : `sprite_${idx}_${target.name.replace(/[^a-zA-Z0-9_]/g, "_")}`;
+        lines.push(`// --- Target ${idx}: ${target.name} (${target.isStage ? "Stage" : "Sprite"}) ---`);
+        const targetConfig = {
+          isStage: target.isStage,
+          name: target.name,
+          variables: target.variables || {},
+          lists: target.lists || {},
+          broadcasts: target.broadcasts || {},
+          comments: target.comments || {},
+          currentCostume: target.currentCostume || 0,
+          costumes: target.costumes || [],
+          sounds: target.sounds || [],
+          volume: target.volume ?? 100,
+          layerOrder: target.layerOrder ?? idx
+        };
+
+        if (target.isStage) {
+          targetConfig.tempo = target.tempo ?? 60;
+          targetConfig.videoTransparency = target.videoTransparency ?? 50;
+          targetConfig.videoState = target.videoState ?? "on";
+          targetConfig.textToSpeechLanguage = target.textToSpeechLanguage ?? null;
+        } else {
+          targetConfig.visible = target.visible ?? true;
+          targetConfig.x = target.x ?? 0;
+          targetConfig.y = target.y ?? 0;
+          targetConfig.size = target.size ?? 100;
+          targetConfig.direction = target.direction ?? 90;
+          targetConfig.draggable = target.draggable ?? false;
+          targetConfig.rotationStyle = target.rotationStyle ?? "all around";
+        }
+
+        lines.push(`const ${varName} = project.addTarget(${JSON.stringify(targetConfig, null, 2)});\n`);
+
+        const blocks = target.blocks || {};
+        const blockKeys = Object.keys(blocks);
+
+        if (blockKeys.length > 0) {
+          const visited = new Set();
+          const topLevelIds = blockKeys.filter(id => blocks[id] && blocks[id].topLevel);
+
+          topLevelIds.forEach(topId => {
+            const topBlock = blocks[topId];
+            if (!topBlock || typeof topBlock !== "object" || Array.isArray(topBlock)) return;
+
+            const chain = [];
+            let currId = topId;
+            while (currId && blocks[currId] && !visited.has(currId)) {
+              visited.add(currId);
+              const b = blocks[currId];
+              chain.push({ id: currId, block: b });
+              currId = b.next;
+            }
+
+            const markNested = (blk) => {
+              if (!blk || !blk.inputs) return;
+              Object.values(blk.inputs).forEach(inp => {
+                if (Array.isArray(inp)) {
+                  for (let k = 1; k < inp.length; k++) {
+                    const ref = inp[k];
+                    if (typeof ref === "string" && blocks[ref] && !visited.has(ref)) {
+                      visited.add(ref);
+                      let subPtr = ref;
+                      while (subPtr && blocks[subPtr]) {
+                        visited.add(subPtr);
+                        markNested(blocks[subPtr]);
+                        subPtr = blocks[subPtr].next;
+                      }
+                    }
+                  }
+                }
+              });
+            };
+            chain.forEach(item => markNested(item.block));
+
+            const serializedChain = chain.map(item => {
+              const b = item.block;
+              const entry = {
+                id: item.id,
+                opcode: b.opcode
+              };
+              if (b.inputs && Object.keys(b.inputs).length > 0) entry.inputs = b.inputs;
+              if (b.fields && Object.keys(b.fields).length > 0) entry.fields = b.fields;
+              if (b.shadow) entry.shadow = true;
+              if (b.mutation) entry.mutation = b.mutation;
+              return entry;
+            });
+
+            lines.push(`${varName}.addScript(${topBlock.x || 40}, ${topBlock.y || 40}, ${JSON.stringify(serializedChain, null, 2)});\n`);
+          });
+
+          const remainingBlocks = {};
+          blockKeys.forEach(id => {
+            if (!visited.has(id)) {
+              remainingBlocks[id] = blocks[id];
+            }
+          });
+
+          if (Object.keys(remainingBlocks).length > 0) {
+            lines.push(`// Nested reporters, substacks, and shadow blocks for ${target.name}`);
+            lines.push(`${varName}.injectRawBlocks(${JSON.stringify(remainingBlocks, null, 2)});\n`);
+          }
+        }
+      });
+
+      lines.push(`return project.toProjectJSON();`);
+      return lines.join("\n");
+    }
+
+    function getStarterProjectJS() {
+      return `// ============================================================================
+// SCRATCH POWER TOOLS (Outerheaven11 Productions) — STARTER PROJECT
+// Unofficial tool — Not affiliated with Scratch or the Scratch Team.
+// ============================================================================
+
+const project = new ScratchProjectBuilder();
+project.enableExtension("pen");
+
+// 1. Stage Setup
+const stage = project.addTarget({
+  isStage: true,
+  name: "Stage"
+});
+
+// 2. PowerBot Sprite Setup
+const sprite1 = project.addTarget({
+  isStage: false,
+  name: "PowerBot",
+  x: 0,
+  y: 0,
+  size: 100,
+  direction: 90
+});
+
+const scoreVarId = sprite1.addVariable("Steps Drawn", 0);
+
+// Build a Pen + Motion script starting with When Green Flag Clicked
+sprite1.addScript(48, 48, [
+  { opcode: "event_whenflagclicked" },
+  { opcode: "pen_clear" },
+  { opcode: "motion_gotoxy", inputs: { X: 0, Y: 0 } },
+  { opcode: "motion_pointindirection", inputs: { DIRECTION: 90 } },
+  {
+    opcode: "pen_setPenColorToColor",
+    inputs: { COLOR: [1, [9, "#0fbd8c"]] }
+  },
+  {
+    opcode: "pen_setPenSizeTo",
+    inputs: { SIZE: 3 }
+  },
+  { opcode: "pen_penDown" },
+  {
+    opcode: "looks_sayforsecs",
+    inputs: {
+      MESSAGE: "Drawing geometric star with Pen!",
+      SECS: 1
+    }
+  },
+  {
+    opcode: "control_repeat",
+    inputs: {
+      TIMES: 12,
+      SUBSTACK: {
+        __substack: [
+          {
+            opcode: "motion_movesteps",
+            inputs: { STEPS: 75 }
+          },
+          {
+            opcode: "motion_turnright",
+            inputs: { DEGREES: 150 }
+          },
+          {
+            opcode: "pen_changePenColorParamBy",
+            fields: { COLOR_PARAM: "color" },
+            inputs: { VALUE: 8 }
+          },
+          {
+            opcode: "data_changevariableby",
+            fields: { VARIABLE: ["Steps Drawn", scoreVarId] },
+            inputs: { VALUE: 1 }
+          }
+        ]
+      }
+    }
+  },
+  { opcode: "pen_penUp" }
+]);
+
+return project.toProjectJSON();`;
+    }
+
+    function ensureDefaultAssets() {
+      if (!AppState.assetFiles.has(`${DEFAULT_STAGE_MD5}.svg`)) {
+        AppState.assetFiles.set(`${DEFAULT_STAGE_MD5}.svg`, DEFAULT_STAGE_SVG);
+      }
+      if (!AppState.assetFiles.has(`${DEFAULT_SPRITE_MD5}.svg`)) {
+        AppState.assetFiles.set(`${DEFAULT_SPRITE_MD5}.svg`, DEFAULT_SPRITE_SVG);
+      }
+    }
+
+    function compileUserJS() {
+      if (AppState.activeTab === "js") {
+        AppState.jsSource = codeEditor.value;
+      }
+
+      try {
+        const runner = new Function("ScratchProjectBuilder", "ScratchTargetHandle", "makeUid", AppState.jsSource);
+        const result = runner(ScratchProjectBuilder, ScratchTargetHandle, makeUid);
+
+        if (!result || typeof result !== "object" || !Array.isArray(result.targets)) {
+          throw new Error("JavaScript must return a valid Scratch project via `return project.toProjectJSON();`.");
+        }
+
+        const validation = validateProjectSchema(result);
+        AppState.compiledProject = result;
+
+        updateInspectorUI(result, validation);
+
+        if (AppState.activeTab === "json") {
+          codeEditor.value = JSON.stringify(result, null, 2);
+        }
+
+        if (validation.errors.length > 0) {
+          setStatus("err", `Compiled with ${validation.errors.length} issue(s): ${validation.errors[0]}`);
+        } else {
+          setStatus("ok", `Compiled ${result.targets.length} target(s), ${validation.totalBlocks} block(s).`);
+        }
+
+        return result;
+      } catch (err) {
+        setStatus("err", `JS Compile Error: ${err.message}`);
+        showToast(`Compile Error: ${err.message}`, true);
+        return null;
+      }
+    }
+
+    function validateProjectSchema(proj) {
+      const errors = [];
+      const warnings = [];
+      let totalBlocks = 0;
+
+      if (!proj.meta || !proj.meta.semver) {
+        errors.push("Missing `meta.semver` (must be '3.0.0').");
+      }
+
+      const stages = proj.targets.filter(t => t.isStage);
+      if (stages.length !== 1) {
+        errors.push(`Project must have exactly 1 Stage (found ${stages.length}).`);
+      }
+
+      proj.targets.forEach((target) => {
+        if (!target.costumes || target.costumes.length === 0) {
+          errors.push(`Target "${target.name}" has 0 costumes.`);
+        } else {
+          target.costumes.forEach(c => {
+            const fname = c.md5ext || `${c.assetId}.${c.dataFormat}`;
+            if (!AppState.assetFiles.has(fname)) {
+              if (c.assetId === DEFAULT_STAGE_MD5) {
+                AppState.assetFiles.set(fname, DEFAULT_STAGE_SVG);
+              } else if (c.assetId === DEFAULT_SPRITE_MD5) {
+                AppState.assetFiles.set(fname, DEFAULT_SPRITE_SVG);
+              } else {
+                warnings.push(`Asset "${fname}" referenced by "${target.name}" is missing.`);
+              }
+            }
+          });
+        }
+
+        const blocks = target.blocks || {};
+        const blockIds = Object.keys(blocks);
+        totalBlocks += blockIds.length;
+
+        blockIds.forEach(id => {
+          const b = blocks[id];
+          if (!b || typeof b !== "object" || Array.isArray(b)) return;
+          if (!b.opcode) {
+            errors.push(`Block "${id}" in "${target.name}" is missing an opcode.`);
+          }
+          if (b.next && !blocks[b.next]) {
+            errors.push(`Block "${id}" points to missing next block "${b.next}".`);
+          }
+        });
+      });
+
+      return { errors, warnings, totalBlocks };
+    }
+
+    function updateInspectorUI(proj, validation) {
+      document.getElementById("metaFileName").textContent = AppState.fileName;
+      document.getElementById("metaExtensions").textContent = (proj.extensions && proj.extensions.length > 0)
+        ? proj.extensions.join(", ")
+        : "none";
+      document.getElementById("metaTargetCount").textContent = proj.targets.length;
+      document.getElementById("metaBlockCount").textContent = validation.totalBlocks;
+      document.getElementById("assetCountBadge").textContent = `${AppState.assetFiles.size} assets`;
+
+      if (AppState.selectedTargetIndex >= proj.targets.length) {
+        AppState.selectedTargetIndex = 0;
+      }
+
+      targetListEl.innerHTML = "";
+      builderTargetEl.innerHTML = "";
+
+      proj.targets.forEach((t, index) => {
+        const blkCount = Object.keys(t.blocks || {}).length;
+        const div = document.createElement("div");
+        div.className = "target-item" + (index === AppState.selectedTargetIndex ? " active" : "");
+        div.innerHTML = `
+          <span>${t.isStage ? "🖼️" : "🐱"} <strong>${escapeHtml(t.name)}</strong></span>
+          <span class="badge-pill">${blkCount} blks</span>
+        `;
+        div.onclick = () => {
+          AppState.selectedTargetIndex = index;
+          updateInspectorUI(proj, validation);
+        };
+        targetListEl.appendChild(div);
+
+        const opt = document.createElement("option");
+        opt.value = index;
+        opt.textContent = `${t.name} (${t.isStage ? "Stage" : "Sprite"})`;
+        if (index === AppState.selectedTargetIndex) opt.selected = true;
+        builderTargetEl.appendChild(opt);
+      });
+
+      const activeTarget = proj.targets[AppState.selectedTargetIndex];
+      renderVisualTree(activeTarget);
+
+      if (validation.errors.length > 0) {
+        validationBoxEl.style.color = "#f87171";
+        validationBoxEl.innerHTML = `❌ <strong>Validation Errors:</strong><br/>• ${validation.errors.join("<br/>• ")}`;
+      } else if (validation.warnings.length > 0) {
+        validationBoxEl.style.color = "#fbbf24";
+        validationBoxEl.innerHTML = `⚠️ <strong>Warnings:</strong><br/>• ${validation.warnings.join("<br/>• ")}`;
+      } else {
+        validationBoxEl.style.color = "#4ade80";
+        validationBoxEl.innerHTML = `✅ <strong>Ready for scratch.mit.edu:</strong> ${validation.totalBlocks} blocks &amp; ${AppState.assetFiles.size} assets verified.`;
+      }
+    }
+
+    function getOpcodeColor(opcode = "") {
+      if (opcode.startsWith("pen_")) return "#0fbd8c";
+      if (opcode.startsWith("motion_")) return "#4c97ff";
+      if (opcode.startsWith("looks_")) return "#9966ff";
+      if (opcode.startsWith("sound_")) return "#cf63cf";
+      if (opcode.startsWith("event_")) return "#ffbf00";
+      if (opcode.startsWith("control_")) return "#ffab19";
+      if (opcode.startsWith("sensing_")) return "#5cb1d6";
+      if (opcode.startsWith("operator_")) return "#59c059";
+      if (opcode.startsWith("data_")) return "#ff8c1a";
+      if (opcode.startsWith("procedures_")) return "#ff6680";
+      return "#64748b";
+    }
+
+    function renderVisualTree(target) {
+      if (!target || !target.blocks) {
+        visualTreeEl.innerHTML = `<div style="color:var(--text-muted); font-size:0.8rem;">No blocks in target.</div>`;
+        return;
+      }
+
+      const blocks = target.blocks;
+      const topIds = Object.keys(blocks).filter(id => blocks[id] && blocks[id].topLevel);
+
+      if (topIds.length === 0) {
+        visualTreeEl.innerHTML = `<div style="color:var(--text-muted); font-size:0.8rem;">No top-level scripts on <strong>${escapeHtml(target.name)}</strong>.</div>`;
+        return;
+      }
+
+      let html = `<div style="font-size:0.74rem; color:var(--text-muted); margin-bottom:0.35rem;">Scripts on <strong>${escapeHtml(target.name)}</strong>:</div>`;
+
+      topIds.forEach((topId) => {
+        html += `<div style="margin-bottom:0.55rem; padding-left:0.4rem; border-left:2px solid #334155;">`;
+        let ptr = topId;
+        let guard = 0;
+        while (ptr && blocks[ptr] && guard < 100) {
+          const b = blocks[ptr];
+          const color = getOpcodeColor(b.opcode);
+          const textColor = b.opcode.startsWith("event_") ? "#1e1b18" : "#ffffff";
+          html += `<div><span class="scratch-block-pill" style="background:${color}; color:${textColor};">${escapeHtml(b.opcode)}</span></div>`;
+          ptr = b.next;
+          guard++;
+        }
+        html += `</div>`;
+      });
+
+      visualTreeEl.innerHTML = html;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function populateTemplateDropdown(categoryKey) {
+      const list = BLOCK_TEMPLATES[categoryKey] || [];
+      builderPresetEl.innerHTML = "";
+      list.forEach((tpl, idx) => {
+        const opt = document.createElement("option");
+        opt.value = tpl.id;
+        opt.textContent = tpl.label;
+        if (idx === 0) opt.selected = true;
+        builderPresetEl.appendChild(opt);
+      });
+      applySelectedTemplate();
+    }
+
+    function applySelectedTemplate() {
+      const cat = builderCategoryEl.value;
+      const tplId = builderPresetEl.value;
+      const tpl = (BLOCK_TEMPLATES[cat] || []).find(item => item.id === tplId);
+      if (!tpl) return;
+
+      builderOpcodeEl.value = tpl.opcode;
+      builderArgsEl.value = JSON.stringify(tpl.args);
+      templateDescEl.textContent = tpl.desc;
+    }
+
+    builderCategoryEl.addEventListener("change", () => {
+      populateTemplateDropdown(builderCategoryEl.value);
+    });
+
+    builderPresetEl.addEventListener("change", applySelectedTemplate);
+
+    document.getElementById("btnInjectBlock").addEventListener("click", () => {
+      if (AppState.activeTab !== "js") switchTab("js");
+
+      const targetIdx = parseInt(builderTargetEl.value, 10) || 0;
+      const insertMode = builderInsertModeEl.value;
+      const cat = builderCategoryEl.value;
+      const tplId = builderPresetEl.value;
+      const tpl = (BLOCK_TEMPLATES[cat] || []).find(item => item.id === tplId);
+
+      const opcode = builderOpcodeEl.value.trim();
+      let parsedArgs = {};
+      try {
+        parsedArgs = JSON.parse(builderArgsEl.value || "{}");
+      } catch {
+        showToast("Invalid JSON in Inputs / Fields box.", true);
+        return;
+      }
+
+      const fieldsObj = tpl && tpl.fields ? tpl.fields : {};
+      const blockDef = {
+        opcode,
+        inputs: parsedArgs,
+        fields: fieldsObj
+      };
+
+      let codeBlock = `\n// Inserted Block (${opcode}) via Scratch Power Tools\n(() => {\n`;
+      if (opcode.startsWith("pen_")) {
+        codeBlock += `  project.enableExtension("pen");\n`;
+      }
+      codeBlock += `  const targetHandle = new ScratchTargetHandle(project.targets[${targetIdx}], project);\n`;
+
+      if (insertMode === "append_active") {
+        codeBlock += `  targetHandle.appendBlocks([${JSON.stringify(blockDef, null, 2)}]);\n`;
+      } else if (insertMode === "new_flag_stack") {
+        const stack = opcode === "event_whenflagclicked"
+          ? [blockDef]
+          : [{ opcode: "event_whenflagclicked" }, blockDef];
+        codeBlock += `  targetHandle.addScript(${Math.floor(60 + Math.random() * 180)}, ${Math.floor(60 + Math.random() * 180)}, ${JSON.stringify(stack, null, 2)});\n`;
+      } else {
+        codeBlock += `  targetHandle.addScript(${Math.floor(80 + Math.random() * 200)}, ${Math.floor(80 + Math.random() * 200)}, [${JSON.stringify(blockDef, null, 2)}]);\n`;
+      }
+      codeBlock += `})();\n`;
+
+      const returnRegex = /return\s+project\.toProjectJSON\(\)\s*;?/;
+      if (returnRegex.test(codeEditor.value)) {
+        codeEditor.value = codeEditor.value.replace(returnRegex, `${codeBlock}\nreturn project.toProjectJSON();`);
+      } else {
+        codeEditor.value += `\n${codeBlock}`;
+      }
+
+      compileUserJS();
+      showToast(`Inserted "${opcode}" into workspace!`);
+    });
+
+    const SNIPPETS = {
+      penSpiral: `
+// Pen Extension: Rainbow Spiral Generator
+(() => {
+  project.enableExtension("pen");
+  const t = new ScratchTargetHandle(project.targets[project.targets.length - 1], project);
+  t.addScript(260, 48, [
+    { opcode: "event_whenflagclicked" },
+    { opcode: "pen_clear" },
+    { opcode: "motion_gotoxy", inputs: { X: 0, Y: 0 } },
+    { opcode: "pen_setPenSizeTo", inputs: { SIZE: 2 } },
+    { opcode: "pen_penDown" },
+    {
+      opcode: "control_repeat",
+      inputs: {
+        TIMES: 36,
+        SUBSTACK: {
+          __substack: [
+            { opcode: "motion_movesteps", inputs: { STEPS: 65 } },
+            { opcode: "motion_turnright", inputs: { DEGREES: 170 } },
+            { opcode: "pen_changePenColorParamBy", fields: { COLOR_PARAM: "color" }, inputs: { VALUE: 6 } }
+          ]
+        }
+      }
+    },
+    { opcode: "pen_penUp" }
+  ]);
+})();`,
+      greenFlagScript: `
+// Added Green Flag Motion + Looks Script
+(() => {
+  const t = new ScratchTargetHandle(project.targets[project.targets.length - 1], project);
+  t.addScript(60, 260, [
+    { opcode: "event_whenflagclicked" },
+    { opcode: "looks_sayforsecs", inputs: { MESSAGE: "Testing custom script!", SECS: 1 } },
+    { opcode: "motion_turnright", inputs: { DEGREES: 45 } }
+  ]);
+})();`,
+      customProcedure: `
+// Added Custom Procedure ("My Block" with Run Without Screen Refresh)
+(() => {
+  const t = new ScratchTargetHandle(project.targets[project.targets.length - 1], project);
+  const protoId = makeUid("proto");
+  const defId = makeUid("def");
+  t.injectRawBlocks({
+    [defId]: {
+      opcode: "procedures_definition",
+      next: null,
+      parent: null,
+      inputs: { custom_block: [1, protoId] },
+      fields: {},
+      shadow: false,
+      topLevel: true,
+      x: 320,
+      y: 60
+    },
+    [protoId]: {
+      opcode: "procedures_prototype",
+      next: null,
+      parent: defId,
+      inputs: {},
+      fields: {},
+      shadow: true,
+      topLevel: false,
+      mutation: {
+        tagName: "mutation",
+        children: [],
+        proccode: "turbo_draw %s",
+        argumentids: "[]",
+        argumentnames: "[]",
+        argumentdefaults: "[]",
+        warp: "true"
+      }
+    }
+  });
+})();`,
+      newSprite: `
+// Added New Sprite Programmatically
+(() => {
+  const extraSprite = project.addTarget({
+    isStage: false,
+    name: "PenBot_${Math.floor(Math.random() * 99)}",
+    x: -80,
+    y: 40,
+    size: 85
+  });
+  extraSprite.addScript(50, 50, [
+    { opcode: "event_whenthisspriteclicked" },
+    { opcode: "looks_sayforsecs", inputs: { MESSAGE: "You clicked me!", SECS: 1.5 } }
+  ]);
+})();`
+    };
+
+    document.querySelectorAll(".snippet-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (AppState.activeTab !== "js") switchTab("js");
+        const codeToInsert = SNIPPETS[btn.dataset.snippet];
+        if (!codeToInsert) return;
+
+        const returnRegex = /return\s+project\.toProjectJSON\(\)\s*;?/;
+        if (returnRegex.test(codeEditor.value)) {
+          codeEditor.value = codeEditor.value.replace(returnRegex, `${codeToInsert}\n\nreturn project.toProjectJSON();`);
+        } else {
+          codeEditor.value += `\n${codeToInsert}`;
+        }
+
+        compileUserJS();
+        showToast("Inserted snippet into JS workspace.");
+      });
+    });
+
+    function switchTab(tabName) {
+      if (tabName === AppState.activeTab) return;
+
+      if (AppState.activeTab === "js") {
+        AppState.jsSource = codeEditor.value;
+      }
+
+      if (tabName === "json") {
+        const compiled = compileUserJS();
+        if (!compiled) return;
+        AppState.activeTab = "json";
+        codeEditor.readOnly = true;
+        codeEditor.value = JSON.stringify(compiled, null, 2);
+      } else {
+        AppState.activeTab = "js";
+        codeEditor.readOnly = false;
+        codeEditor.value = AppState.jsSource;
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tabName);
+      });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById("btnCompilePreview").addEventListener("click", () => {
+      if (AppState.activeTab !== "js") switchTab("js");
+      compileUserJS();
+    });
+
+    document.getElementById("btnResetStarter").addEventListener("click", () => {
+      AppState.fileName = "starter_project.sb3";
+      AppState.assetFiles.clear();
+      ensureDefaultAssets();
+      switchTab("js");
+      codeEditor.value = getStarterProjectJS();
+      compileUserJS();
+      showToast("Loaded clean starter project with Pen extension.");
+    });
+
+    function buildStandaloneHtmlString() {
+      const clone = document.documentElement.cloneNode(true);
+      const clonedEditor = clone.querySelector("#codeEditor");
+      if (clonedEditor) {
+        clonedEditor.textContent = AppState.activeTab === "js" ? codeEditor.value : AppState.jsSource;
+      }
+      const clonedToast = clone.querySelector("#toast");
+      if (clonedToast) clonedToast.style.display = "none";
+      const clonedModal = clone.querySelector("#exportModal");
+      if (clonedModal) clonedModal.style.display = "none";
+      const clonedDrop = clone.querySelector("#dropOverlay");
+      if (clonedDrop) clonedDrop.classList.remove("active");
+      return "<!DOCTYPE html>\n" + clone.outerHTML;
+    }
+
+    const exportModal = document.getElementById("exportModal");
+    const exportDataUriBox = document.getElementById("exportDataUriBox");
+    const exportSourceBox = document.getElementById("exportSourceBox");
+    const btnModalBlobDownload = document.getElementById("btnModalBlobDownload");
+    const btnModalSavePicker = document.getElementById("btnModalSavePicker");
+
+    function triggerAnchorDownload(url, filename) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    btnModalSavePicker.addEventListener("click", async () => {
+      if (!AppState.lastExportBlob) return;
+      if (typeof window.showSaveFilePicker === "function") {
+        try {
+          const isHtml = AppState.lastExportName.endsWith(".html");
+          const handle = await window.showSaveFilePicker({
+            suggestedName: AppState.lastExportName,
+            types: isHtml
+              ? [{ description: "HTML Web App", accept: { "text/html": [".html"] } }]
+              : [{ description: "Scratch 3.0 Project", accept: { "application/octet-stream": [".sb3"] } }]
+          });
+          const writable = await handle.createWritable();
+          await writable.write(AppState.lastExportBlob);
+          await writable.close();
+          showToast(`✅ Saved "${AppState.lastExportName}" directly!`);
+        } catch (err) {
+          if (err && err.name !== "AbortError") {
+            showToast(`Save As blocked in preview iframe: ${err.message}`, true);
+          }
+        }
+      } else {
+        showToast("Your browser does not support File System Save Picker here; use Direct Download or Copy Download URL.", true);
+      }
+    });
+
+    document.getElementById("btnDownloadHtml").addEventListener("click", () => {
+      const fullHtml = buildStandaloneHtmlString();
+      const blob = new Blob([fullHtml], { type: "text/html;charset=utf-8" });
+      if (AppState.lastBlobUrl) URL.revokeObjectURL(AppState.lastBlobUrl);
+      const blobUrl = URL.createObjectURL(blob);
+
+      AppState.lastExportBlob = blob;
+      AppState.lastExportName = "index.html";
+      AppState.lastBlobUrl = blobUrl;
+
+      const dataUri = "data:text/html;charset=utf-8," + encodeURIComponent(fullHtml);
+
+      btnModalBlobDownload.href = blobUrl;
+      btnModalBlobDownload.download = "index.html";
+      btnModalBlobDownload.type = "text/html";
+      btnModalBlobDownload.textContent = "⬇️ Direct Download (index.html)";
+      btnModalSavePicker.textContent = "💾 Save As index.html...";
+
+      exportDataUriBox.value = dataUri;
+      document.getElementById("exportSourceLabel").textContent = "Standalone index.html Source Code";
+      exportSourceBox.value = fullHtml;
+
+      document.getElementById("exportModalTitle").textContent = "🌐 Save or Copy Standalone index.html";
+      document.getElementById("exportModalNote").innerHTML =
+        `Click <strong>⬇️ Direct Download (index.html)</strong> or right-click it → <strong>Save link as...</strong>. If blocked by this preview frame, click <strong>📋 Copy Download URL</strong> and paste it into a new browser tab's address bar.`;
+
+      exportModal.style.display = "flex";
+      triggerAnchorDownload(blobUrl, "index.html");
+    });
+
+    document.getElementById("btnCopyDataUri").addEventListener("click", () => {
+      exportDataUriBox.focus();
+      exportDataUriBox.select();
+      const ok = copyTextFallback(exportDataUriBox.value);
+      if (ok) {
+        showToast("✅ Copied download URL! Open a new browser tab, paste into the address bar, and press Enter.");
+      } else {
+        showToast("Highlight the URL box and press Ctrl+C / Cmd+C.", true);
+      }
+    });
+
+    document.getElementById("btnModalCopy").addEventListener("click", () => {
+      exportSourceBox.focus();
+      exportSourceBox.select();
+      const ok = copyTextFallback(exportSourceBox.value);
+      if (ok) {
+        showToast("✅ Copied contents to clipboard!");
+      } else {
+        showToast("Highlight the text box and press Ctrl+C / Cmd+C.", true);
+      }
+    });
+
+    document.getElementById("btnCloseModal").addEventListener("click", () => {
+      exportModal.style.display = "none";
+    });
+
+    /**
+     * Unified .sb3 File Loader (Used by both File Picker and Drag & Drop)
+     */
+    async function handleSb3File(file) {
+      if (!file) return;
+
+      try {
+        setStatus("warn", `Unpacking ${file.name}...`);
+        const arrayBuffer = await file.arrayBuffer();
+        const zip = await JSZip.loadAsync(arrayBuffer);
+
+        const projectFile = zip.file("project.json");
+        if (!projectFile) {
+          throw new Error("Invalid .sb3 archive: missing project.json.");
+        }
+
+        const projectJson = JSON.parse(await projectFile.async("string"));
+
+        AppState.assetFiles.clear();
+        ensureDefaultAssets();
+
+        const assetPromises = [];
+        zip.forEach((relativePath, zipEntry) => {
+          if (!zipEntry.dir && relativePath !== "project.json") {
+            assetPromises.push(
+              zipEntry.async("uint8array").then(data => {
+                AppState.assetFiles.set(relativePath, data);
+              })
+            );
+          }
+        });
+        await Promise.all(assetPromises);
+
+        AppState.fileName = file.name;
+        AppState.selectedTargetIndex = 0;
+
+        const decompiledJS = decompileProjectToJS(projectJson);
+        AppState.jsSource = decompiledJS;
+
+        switchTab("js");
+        codeEditor.value = decompiledJS;
+        compileUserJS();
+        showToast(`Imported "${file.name}" (${AppState.assetFiles.size} assets preserved).`);
+      } catch (err) {
+        setStatus("err", `Failed to load .sb3: ${err.message}`);
+        showToast(`Import Error: ${err.message}`, true);
+      }
+    }
+
+    sb3Upload.addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      await handleSb3File(file);
+      sb3Upload.value = "";
+    });
+
+    /**
+     * Full-Window Drag & Drop Handlers for .sb3 Files
+     */
+    let dragDepth = 0;
+
+    window.addEventListener("dragenter", (e) => {
+      e.preventDefault();
+      if (e.dataTransfer && Array.from(e.dataTransfer.types || []).includes("Files")) {
+        dragDepth++;
+        dropOverlay.classList.add("active");
+      }
+    });
+
+    window.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      if (e.dataTransfer) {
+        e.dataTransfer.dropEffect = "copy";
+      }
+    });
+
+    window.addEventListener("dragleave", (e) => {
+      e.preventDefault();
+      dragDepth = Math.max(0, dragDepth - 1);
+      if (dragDepth === 0) {
+        dropOverlay.classList.remove("active");
+      }
+    });
+
+    window.addEventListener("drop", async (e) => {
+      e.preventDefault();
+      dragDepth = 0;
+      dropOverlay.classList.remove("active");
+
+      const files = e.dataTransfer && e.dataTransfer.files;
+      if (!files || files.length === 0) return;
+
+      const droppedFile = Array.from(files).find(f => /\.(sb3|zip)$/i.test(f.name)) || files[0];
+      await handleSb3File(droppedFile);
+    });
+
+    /**
+     * Build & Download Modified .sb3 (Using application/octet-stream so OS does not append .zip)
+     */
+    document.getElementById("btnExportSb3").addEventListener("click", async () => {
+      const projectJson = compileUserJS();
+      if (!projectJson) return;
+
+      try {
+        setStatus("warn", "Packaging modified .sb3 archive...");
+        const zip = new JSZip();
+        zip.file("project.json", JSON.stringify(projectJson));
+
+        const referencedAssets = new Set();
+        projectJson.targets.forEach(t => {
+          (t.costumes || []).forEach(c => {
+            referencedAssets.add(c.md5ext || `${c.assetId}.${c.dataFormat}`);
+          });
+          (t.sounds || []).forEach(s => {
+            referencedAssets.add(s.md5ext || `${s.assetId}.${s.dataFormat}`);
+          });
+        });
+
+        referencedAssets.forEach(assetName => {
+          if (AppState.assetFiles.has(assetName)) {
+            zip.file(assetName, AppState.assetFiles.get(assetName));
+          }
+        });
+
+        const baseName = AppState.fileName.replace(/\.(sb3|zip)$/i, "");
+        const outName = `${baseName}_powertools.sb3`;
+
+        // Use application/octet-stream instead of application/zip so browsers keep the .sb3 extension
+        const zipBuffer = await zip.generateAsync({
+          type: "arraybuffer",
+          compression: "DEFLATE",
+          compressionOptions: { level: 6 }
+        });
+
+        const base64Zip = await zip.generateAsync({
+          type: "base64",
+          compression: "DEFLATE",
+          compressionOptions: { level: 6 }
+        });
+
+        const sb3Blob = new Blob([zipBuffer], { type: "application/octet-stream" });
+        if (AppState.lastBlobUrl) URL.revokeObjectURL(AppState.lastBlobUrl);
+        const blobUrl = URL.createObjectURL(sb3Blob);
+
+        AppState.lastExportBlob = sb3Blob;
+        AppState.lastExportName = outName;
+        AppState.lastBlobUrl = blobUrl;
+
+        // Trigger immediate browser download
+        triggerAnchorDownload(blobUrl, outName);
+
+        // Configure modal with live .sb3 download + octet-stream data: URL fallback
+        const sb3DataUri = "data:application/octet-stream;base64," + base64Zip;
+        btnModalBlobDownload.href = blobUrl;
+        btnModalBlobDownload.download = outName;
+        btnModalBlobDownload.type = "application/octet-stream";
+        btnModalBlobDownload.textContent = `⬇️ Direct Download (${outName})`;
+        btnModalSavePicker.textContent = `💾 Save As ${outName}...`;
+
+        exportDataUriBox.value = sb3DataUri;
+        document.getElementById("exportSourceLabel").textContent = "Compiled project.json Preview";
+        exportSourceBox.value = JSON.stringify(projectJson, null, 2);
+
+        document.getElementById("exportModalTitle").textContent = `📦 Exported ${outName} (${(sb3Blob.size / 1024).toFixed(1)} KB)`;
+        document.getElementById("exportModalNote").innerHTML =
+          `Click <strong>⬇️ Direct Download (${escapeHtml(outName)})</strong> or <strong>💾 Save As ${escapeHtml(outName)}...</strong>. If your OS or browser ever saves it with a <code>.zip</code> extension, simply rename <code>.zip</code> to <code>.sb3</code>—an <code>.sb3</code> file is an identical ZIP container with a <code>.sb3</code> extension, and <strong>scratch.mit.edu</strong> accepts it directly.`;
+
+        exportModal.style.display = "flex";
+        setStatus("ok", `Packaged "${outName}" (${(sb3Blob.size / 1024).toFixed(1)} KB) — Ready for scratch.mit.edu!`);
+      } catch (err) {
+        setStatus("err", `Export failed: ${err.message}`);
+        showToast(`Export Error: ${err.message}`, true);
+      }
+    });
+
+    codeEditor.addEventListener("keydown", (e) => {
+      if (e.key === "Tab") {
+        e.preventDefault();
+        const start = codeEditor.selectionStart;
+        const end = codeEditor.selectionEnd;
+        codeEditor.value = codeEditor.value.substring(0, start) + "  " + codeEditor.value.substring(end);
+        codeEditor.selectionStart = codeEditor.selectionEnd = start + 2;
+      }
+    });
+
+    ensureDefaultAssets();
+    populateTemplateDropdown("pen");
+    if (!codeEditor.value.trim()) {
+      codeEditor.value = getStarterProjectJS();
+    }
+    compileUserJS();
+  </script> data:text/html;charset=utf-8,
+<meta data-sandbox-injected="" http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src https://fonts.gstatic.com https://www.gstatic.com https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; font-src https://fonts.gstatic.com data: https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; form-action 'none'; frame-src https://www.google.com/maps/; worker-src blob: https://*.scf.usercontent.goog; img-src https://*.gstatic.com https://unsplash.com https://images.unsplash.com https://flagcdn.com https://a.espncdn.com https://placehold.co https://lens.usercontent.google.com https://img.youtube.com https://lh3.googleusercontent.com https://maps.googleapis.com data: https://encrypted-tbn0.gstatic.com https://encrypted-tbn1.gstatic.com https://encrypted-tbn2.gstatic.com https://encrypted-tbn3.gstatic.com https://lh3.googleusercontent.com/grass-cs/ https://lh3.googleusercontent.com/gps-cs-s/ https://lh3.googleusercontent.com/p/; media-src 'none'; object-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://widgetlibs.static.usercontent.goog https://*.scf.usercontent.goog https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com; style-src 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://www.gstatic.com/ https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://maps.googleapis.com https://places.googleapis.com https://cdn.tailwindcss.com;"><meta data-sandbox-injected="" charset="UTF-8"><meta data-sandbox-injected="" name="viewport" content="width=device-width, initial-scale=1.0"><meta data-sandbox-injected="true" name="color-scheme" content="dark light"><meta name="enable-onep-api" content="false"><script data-sandbox-injected="true">(function(){var g=Object.defineProperty,k=globalThis,l=function(a,b){if(b)a:{var c=k;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&g(c,a,{configurable:!0,writable:!0,value:b})}};l("Promise.withResolvers",function(a){return a?a:function(){var b,c;return{promise:new Promise(function(d,e){b=d;c=e}),resolve:b,reject:c}}});var m=function(a){return typeof a==="object"&&a!==null&&"kind"in a&&typeof a.kind==="string"&&("payload"in a||a.kind==="___CROSS_FRAME_HANDSHAKE___")},n=class{constructor(){this.j=new Map}i(a){var b=a.data;if(m(b)){let c=b.payload;if(b=this.j.get(b.kind))(a=a.ports&&a.ports.length>0?a.ports:void 0)?b(c,a):b(c)}}sendMessage(a,b,c){if(!this.port)throw Error("a");a={kind:String(a),payload:b||{}};c&&c.length>0?this.port.postMessage(a,c):this.port.postMessage(a)}},p=async function(a){var b=window.parent;
+return a.h?{}:new Promise(c=>{var d=e=>{e.source===b&&m(e.data)&&e.data.kind==="___CROSS_FRAME_HANDSHAKE___"&&(window.removeEventListener("message",d),a.port=e.ports[0],a.port.onmessage=a.i.bind(a),a.h=!0,c(e.data.payload||{}))};window.addEventListener("message",d)})},q=class extends n{constructor(){super(...arguments);this.h=!1}};if(typeof window!=="undefined"&&window.history){let a=window.history.replaceState.bind(window.history);window.history.replaceState=(c,d,e)=>{try{a(c,d,e)}catch{}};let b=window.history.pushState.bind(window.history);window.history.pushState=(c,d,e)=>{try{b(c,d,e)}catch{}}}
+if(typeof window!=="undefined"&&window.fetch){let a=window.fetch.bind(window);window.fetch=async(...b)=>{try{return await a(...b)}catch(c){b=b[0];b=typeof b==="string"?b:b&&typeof b==="object"&&"url"in b?String(b.url||""):String(b||"");if(b.includes("tracking")||b.includes("analytics")||b.includes("beacon"))return new Response(null,{status:204});throw c;}}}var {promise:r,resolve:t}=Promise.withResolvers(),{promise:u,resolve:v}=Promise.withResolvers(),w=!1;
+(async function(){var a=new q,b=await p(a);b&&b.enableSandboxToEditorSync&&(w=!!b.enableSandboxToEditorSync);if(b&&b.initialPayload){let c=b.initialPayload;window.initialPayload=c;window.setTimeout(()=>{window.dispatchEvent(new MessageEvent("message",{data:c}))},0)}t(a);(a=a.port)&&v(a)})();function x(a){r.then(b=>{b.sendMessage("ERROR",{error:a})})}window.onerror=(a,b,c,d,e)=>{x(e);return!0};
+window.onunhandledrejection=a=>{var b=String(a.reason||"");b.includes("Failed to fetch")||b.includes("Content Security Policy")||b.includes("replaceState")||x(Error(a.reason));a.preventDefault()};
+window.document.addEventListener("DOMContentLoaded",()=>{r.then(a=>{a.sendMessage("ISOLATE_READY",{});var b=window.document.querySelector("#resize-target")||window.document.body,c=NaN,d=NaN,e=!1;(new ResizeObserver(()=>{e||(e=!0,window.requestAnimationFrame(()=>{e=!1;var f=Math.ceil(b.scrollHeight),h=Math.ceil(b.scrollWidth);f===c&&h===d||f===0&&h===0||(c=f,d=h,a.sendMessage("RESIZE",{height:f,width:h}))}))})).observe(b);if(w){let f;(new MutationObserver(()=>{f&&window.clearTimeout(f);f=window.setTimeout(()=>
+{f=void 0;a.sendMessage("HTML_CHANGED",{html:"<!DOCTYPE html>\n"+window.document.documentElement.outerHTML})},500)})).observe(window.document.documentElement,{attributes:!0,childList:!0,subtree:!0,characterData:!0})}})});window.addEventListener("resizeRequest",()=>{r.then(a=>{var b=window.document.querySelector("#resize-target")||window.document.body,c=Math.ceil(b.scrollHeight);b=Math.ceil(b.scrollWidth);c===0&&b===0||a.sendMessage("MANUAL_RESIZE",{height:c,width:b})})});
+function y(a){var b=null;a instanceof Element?b=a:a&&a.nodeType===Node.TEXT_NODE&&(b=a.parentElement);if(!b)return null;for(a=b;a&&a!==window.document.body;){if(a.matches('a,button,input,textarea,select,option,details,summary,area,[jsaction],[data-jsaction],[role],[tabindex]:not([tabindex="-1"])'))return z(a);if(a instanceof HTMLElement&&a.isContentEditable)return z(a);a=a.parentElement}return null}
+function z(a){var b={tagName:a.tagName.toUpperCase(),attributes:{}},c=["role","jsaction","data-jsaction","tabindex"];for(let d of c)c=a.getAttribute(d),c!==null&&(b.attributes[d]=c);a instanceof HTMLElement&&a.isContentEditable&&(b.isContentEditable=!0);return b}window.addEventListener("click",a=>{var b=(a=a.target)?y(a):null;r.then(c=>{c.sendMessage("CLICK",{matchedNode:b})})},!0);
+window.addEventListener("request_window_open",a=>{var b=a.detail;r.then(c=>{c.sendMessage("REQUEST_WINDOW_OPEN",{url:b.url,target:b.target,features:b.features})})});window.sandboxConsoleLog=(a,b)=>{r.then(c=>{c.sendMessage("CONSOLE_LOG",{logLevel:a,message:b})})};if(document.querySelector('meta[name="enable-onep-api"]')?.getAttribute("content")==="true"){let a=!1;window.claimPortReady=()=>{if(a)return null;a=!0;return u}}window.logError=x;}).call(this);</script><script>(function(){var d=console.warn,e=console.error,f=console.info;function g(c){return c.map(a=>{try{return a instanceof Error?a.toString():typeof a==="object"?JSON.stringify(a):String(a)}catch(b){return String(a)}}).join(" ")}function h(c,a){return(...b)=>{a.apply(console,b);b=g(b);b.startsWith("Sandbox ready")||b.startsWith("Sandbox frame bootstrapping")||window.sandboxConsoleLog&&window.sandboxConsoleLog(c,b)}}console.log=h("log",console.log);console.warn=h("warn",d);console.error=h("error",e);
+console.info=h("info",f);window.addEventListener("error",c=>{window.sandboxConsoleLog&&window.sandboxConsoleLog("error",c.message)});}).call(this);</script><script>(function(){window.open=(a,b,c)=>{var d;a&&(d=a instanceof URL?a.toString():String(a));window.dispatchEvent(new CustomEvent("request_window_open",{detail:{url:d,target:b,features:c}}));return null};var e,f,g,h,k,l=!1,m=!1;function n(){k=h=g=f=e=void 0;m=l=!1}
+function p(a){if(a.button===0){var b=(a.target instanceof Element?a.target:null)?.closest("a")??void 0;if(a.type!=="mousedown"||!m||b==null||e!==b)if(b){var c=b.getBoundingClientRect();e=b;f=c.left;g=c.top;h=a.clientX;k=a.clientY;l=!1;m=a.type==="pointerdown"}else n()}}function q(a){e!=null&&h!==void 0&&k!==void 0&&(Math.abs(a.clientX-h)>5||Math.abs(a.clientY-k)>5)&&(l=!0)}window.addEventListener("pointerdown",p,!0);window.addEventListener("mousedown",p,!0);
+window.addEventListener("pointermove",q,!0);window.addEventListener("mousemove",q,!0);window.addEventListener("pointercancel",n,!0);
+window.addEventListener("click",a=>{var b=(a.target instanceof Element?a.target:null)?.closest("a"),c=b?.getBoundingClientRect();c=c!==void 0&&f!==void 0&&g!==void 0&&(Math.abs(c.left-f)>5||Math.abs(c.top-g)>5);var d=l||h!==void 0&&k!==void 0&&(Math.abs(a.clientX-h)>5||Math.abs(a.clientY-k)>5);c=a.detail>0&&b!=null&&e===b&&d&&c;n();b&&b.hasAttribute("href")&&(b=b.getAttribute("href")??"",d=b.trim(),d.startsWith("#")||(d=d.replace(/[\u0000-\u0020]+/g,""),d===""||/^javascript:/i.test(d)?a.preventDefault():
+c||a.defaultPrevented?(a.preventDefault(),a.stopPropagation()):(a.preventDefault(),a.stopPropagation(),window.dispatchEvent(new CustomEvent("request_window_open",{detail:{url:b,target:"_blank"}})))))},!0);}).call(this);</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Scratch Power Tools — Outerheaven11 Productions</title><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script></body></html>
